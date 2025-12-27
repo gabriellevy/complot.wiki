@@ -11,6 +11,9 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 ## juillet
 ### 26
 [nationalisation du canal de Suez](https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez)
+## octobre
+### 23
+[insurrection de Budapest](https://fr.wikipedia.org/wiki/R%C3%A9volution_hongroise_de_1956)
 
 # 1958
 
