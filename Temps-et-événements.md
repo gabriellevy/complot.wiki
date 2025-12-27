@@ -7,6 +7,11 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 [Début du jeu](Intro)
 
+# 1956
+## juillet
+### 26
+[nationalisation du canal de Suez](https://fr.wikipedia.org/wiki/Crise_du_canal_de_Suez)
+
 # 1958
 
 ## novembre 
