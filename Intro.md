@@ -1,0 +1,7 @@
+Vous vous êtes considérablement enrichi pendant la 2ème guerre mondiale. Maintenant que la victoire est acquise se pose la question du futur de vos diverses entreprises et investissements.
+
+Heureusement [Harry S. Truman](https://fr.wikipedia.org/wiki/Harry_S._Truman), qui succède à [Franklin Delano Roosevelt](https://fr.wikipedia.org/wiki/Franklin_Delano_Roosevelt) en [avril 1945](https://fr.wikipedia.org/wiki/Avril_1945), considère que l'avenir et la sécurité des États-Unis ne peuvent pas être assurés par un retour à l'[isolationnisme](https://fr.wikipedia.org/wiki/Isolationnisme_aux_%C3%89tats-Unis) mais doivent au contraire reposer sur une politique extérieure de propagation de leur [modèle démocratique et libéral](https://fr.wikipedia.org/wiki/Lib%C3%A9ralisme_contemporain_aux_%C3%89tats-Unis), de défense de leurs intérêts économiques et d'[endiguement du communisme](https://fr.wikipedia.org/wiki/Doctrine_Truman).
+
+Avec votre domination financière et militaire des opportunités sans limites s'ouvrent à vous. L'Europe est à genou et devra se soumettre. Leurs empires ne tiendront plus très longtemps et sont autant de marchés à conquérir.
+
+Oui, les prochaines décennies vont être passionnantes.
