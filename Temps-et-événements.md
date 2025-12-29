@@ -41,6 +41,10 @@ Fin de la [Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_gr
 # 1952
 La Turquie rejoint l'OTAN.
 
+# 1954
+## juillet
+Fin de la [Guerre d'indochine](https://fr.wikipedia.org/wiki/Guerre_d%27Indochine)
+
 # 1956
 ## juillet
 ### 26
@@ -61,4 +65,7 @@ La Turquie rejoint l'OTAN.
 ### 14
 [Crise des missiles de Cuba](https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba)
 
+# 1975
+## Avril
+[Chute de Saïgon](https://fr.wikipedia.org/wiki/Chute_de_Sa%C3%AFgon)
 
