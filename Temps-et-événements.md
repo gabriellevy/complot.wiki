@@ -84,3 +84,7 @@ Histoire à dormir debout entre navires américains et nord-vietnamien qui va pe
 ### 30
 [Chute de Saïgon](https://fr.wikipedia.org/wiki/Chute_de_Sa%C3%AFgon)
 
+# 1979
+## décembre
+### 24
+Début de la [Guerre d'Afghanistan](https://fr.wikipedia.org/wiki/Guerre_d%27Afghanistan_(1979-1989))
