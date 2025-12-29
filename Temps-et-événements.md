@@ -73,6 +73,12 @@ Fin de la [Guerre d'indochine](https://fr.wikipedia.org/wiki/Guerre_d%27Indochin
 ### 14
 [Crise des missiles de Cuba](https://fr.wikipedia.org/wiki/Crise_des_missiles_de_Cuba)
 
+# 1964
+## août
+### 4
+[Incidents du golfe du Tonkin](https://fr.wikipedia.org/wiki/Incidents_du_golfe_du_Tonkin)
+Histoire à dormir debout entre navires américains et nord-vietnamien qui va permettre de justifier l'entrée en guerre des États-unis contre le Vietnam qui était en fait déjà commencée mais pas officielle. L'important est d'avoir une justification pour donner les plein pouvoirs au président pour envoyer le contingent américain au Vietnam.
+
 # 1975
 ## Avril
 ### 30
