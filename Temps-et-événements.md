@@ -46,6 +46,11 @@ Début de la [Guerre de Corée](https://fr.wikipedia.org/wiki/Guerre_de_Cor%C3%A
 # 1952
 La Turquie rejoint l'OTAN.
 
+# 1953
+## Juillet
+### 27
+Fin de la [Guerre de Corée](https://fr.wikipedia.org/wiki/Guerre_de_Cor%C3%A9e)
+
 # 1954
 ## juillet
 Fin de la [Guerre d'indochine](https://fr.wikipedia.org/wiki/Guerre_d%27Indochine)
