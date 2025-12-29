@@ -26,6 +26,11 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 ### 17
 [Coup de Prague](https://fr.wikipedia.org/wiki/Coup_de_Prague)
 
+# 1949
+## Octobre
+### 16
+[Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_grecque)
+
 # 1952
 La Turquie rejoint l'OTAN.
 
