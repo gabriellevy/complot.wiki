@@ -54,9 +54,7 @@ Fin de la [Guerre d'indochine](https://fr.wikipedia.org/wiki/Guerre_d%27Indochin
 [insurrection de Budapest](https://fr.wikipedia.org/wiki/R%C3%A9volution_hongroise_de_1956)
 
 # 1958
-
 ## novembre 
-
 ### 27 
 [seconde crise de [Berlin](https://fr.wikipedia.org/wiki/Berlin)](https://fr.wikipedia.org/wiki/Crise_de_Berlin_(1958-1963))
 
