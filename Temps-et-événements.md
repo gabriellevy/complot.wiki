@@ -28,6 +28,8 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 # 1949
 ## Octobre
+### 1er
+Victoire des communistes chinois et proclamation de la république populaire de Chine par Mao Zedong.
 ### 16
 Fin de la [Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_grecque)
 
