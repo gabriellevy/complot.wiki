@@ -7,6 +7,11 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 [Début du jeu](Intro)
 
+# 1948
+## Février
+### 17
+[Coup de Prague](https://fr.wikipedia.org/wiki/Coup_de_Prague)
+
 # 1956
 ## juillet
 ### 26
