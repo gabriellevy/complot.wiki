@@ -38,6 +38,11 @@ Victoire des communistes chinois et proclamation de la république populaire de 
 ### 16
 Fin de la [Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_grecque)
 
+# 1950
+## juin
+### 25
+Début de la [Guerre de Corée](https://fr.wikipedia.org/wiki/Guerre_de_Cor%C3%A9e)
+
 # 1952
 La Turquie rejoint l'OTAN.
 
