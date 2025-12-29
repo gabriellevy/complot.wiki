@@ -26,6 +26,9 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 ### 17
 [Coup de Prague](https://fr.wikipedia.org/wiki/Coup_de_Prague)
 
+# 1952
+La Turquie rejoint l'OTAN.
+
 # 1956
 ## juillet
 ### 26
