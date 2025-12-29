@@ -1,3 +1,8 @@
+# 1944
+## juillet
+### 1er
+[Accords de Bretton Woods](https://fr.wikipedia.org/wiki/Accords_de_Bretton_Woods)
+
 # 1945
 
 ## Avril
@@ -5,7 +10,7 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 à lire : [doctrine Truman](https://fr.wikipedia.org/wiki/Doctrine_Truman)
 
-[Début du jeu](Intro)
+---------------> [Début du jeu](Intro) ------------- ?
 
 # 1948
 ## Février
