@@ -12,6 +12,11 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 ---------------> [Début du jeu](Intro) ------------- ?
 
+# 1946
+## novembre
+### 23
+Début de la [Guerre d'Indochine](https://fr.wikipedia.org/wiki/Guerre_d%27Indochine).
+
 # 1947
 ## Septembre
 ### 20
