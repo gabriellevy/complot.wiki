@@ -29,7 +29,7 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 # 1949
 ## Octobre
 ### 16
-[Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_grecque)
+Fin de la [Guerre civile grecque](https://fr.wikipedia.org/wiki/Guerre_civile_grecque)
 
 # 1952
 La Turquie rejoint l'OTAN.
