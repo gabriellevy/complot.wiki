@@ -12,6 +12,11 @@ Harry S. Truman succède à Franklin Delano Roosevelt. Sa doctrine interventionn
 
 ---------------> [Début du jeu](Intro) ------------- ?
 
+# 1947
+## Octobre
+### 30
+[Accord général sur les tarifs douaniers et le commerce](https://fr.wikipedia.org/wiki/Accord_g%C3%A9n%C3%A9ral_sur_les_tarifs_douaniers_et_le_commerce)
+
 # 1948
 ## Février
 ### 17
