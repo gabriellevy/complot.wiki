@@ -1,3 +1,5 @@
+J'en suis à [Première crise de Berlin et consolidation des deux blocs (1948-1955)](https://fr.wikipedia.org/wiki/Guerre_froide#Premi%C3%A8re_crise_de_Berlin_et_consolidation_des_deux_blocs_(1948-1955))
+--------------------------------------------------------------------------------------------------------
 # 1944
 ## juillet
 ### 1er
@@ -88,3 +90,8 @@ Histoire à dormir debout entre navires américains et nord-vietnamien qui va pe
 ## décembre
 ### 24
 Début de la [Guerre d'Afghanistan](https://fr.wikipedia.org/wiki/Guerre_d%27Afghanistan_(1979-1989))
+
+# 1989
+## février
+### 15
+Fin de la [Guerre d'Afghanistan](https://fr.wikipedia.org/wiki/Guerre_d%27Afghanistan_(1979-1989))
