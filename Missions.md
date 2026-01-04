@@ -8,3 +8,9 @@ Augmente la loyauté de l'agent ciblé envers vous (il n'y a pas de "pure" loyau
 ### Faire libérer
 ### Faire élire
 Un politicien corrompu qu'on veut mettre à la tête d'un pays pour y acquérir de l'influence
+
+# Sur des événements
+(les événements étant toujours liés à un lieu)
+## Troubles dans un lieu particulier
+Rapport d'investissement gains/pertes actuels si il y avait une guerre, un coup d'état communiste etc (selon le niveau d'information que possède le joueur sur le lieu en question).
+### 
