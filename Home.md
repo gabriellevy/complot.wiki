@@ -2,6 +2,8 @@ Jeux de domination du monde depuis l'ombre en contrôlant des agents qu'on envoi
 
 [Intro](Intro)
 
-[Temps et événements](https://github.com/gabriellevy/complot/wiki/Temps-et-%C3%A9v%C3%A9nements)
+[Jouabilité et déroulement du temps](Jouabilité)
 
 [Interface](Interface)
+
+[Liste des événements historiques](https://github.com/gabriellevy/complot/wiki/Temps-et-%C3%A9v%C3%A9nements)
