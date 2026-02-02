@@ -2,7 +2,7 @@ Jeux de domination du monde depuis l'ombre en contrôlant des agents qu'on envoi
 
 [Intro](Intro)
 
-[Jouabilité et déroulement du temps](Jouabilité)
+[Jouabilité et concepts](Jouabilité)
 
 [Interface](Interface)
 
