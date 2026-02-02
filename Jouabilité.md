@@ -1,6 +1,6 @@
 # Flux de gameplay
 
-Des événements arrivent régulièrement au fur et à mesure que le temps passe. Certains sont purement historiques.
+Des [événements](Événements) arrivent régulièrement au fur et à mesure que le temps passe. Certains sont purement historiques.
 - certains permettent des réactions par envoi d'argent
 - d'autres affichent des effets sur la carte (qui peuvent ensuite être éventuellement affectés par des envois d'agents)
 
