@@ -15,5 +15,5 @@ L'évolution de l'empire du joueur est continuelle? Le temps affecte
 - la loyauté de ses agents (qui baisse légèrement par défaut ce qui nécessite des mssions pour la remonter par exemple)
 
 # Actions possibles
-## recruter des agents
+## recruter des [agents](Agents)
 ## Envoyer des agents en [mission](Missions)
